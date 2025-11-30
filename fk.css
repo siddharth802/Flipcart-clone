@@ -1,0 +1,474 @@
+
+* {
+  box-sizing: border-box;
+}
+a{
+  cursor: pointer;
+  text-decoration: none;
+}
+body {
+  margin: 0;
+  padding-top: 60px; /* header fix offset */
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+button{
+    border: none;
+}
+
+/*  Header */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: antiquewhite;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 20px;
+  z-index: 100;
+  height: 120px;
+}
+
+.flipkart-logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.search-box {
+  width: 30%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.header-container span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 16px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+/*  Navbar */
+.navbar-container {
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+  gap: 20px;
+  padding: 15px;
+  background: white;
+  position: static;
+  margin-top: 60px;
+}
+
+/* dropdown */
+.dropdown{
+  position: relative;
+  display: inline-block;
+}
+.btn{
+  padding: 10px 20px;
+  /* background: #343a34; */
+  color: rgb(21, 20, 20);
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.dropdown-menu{
+  list-style: none;
+  padding: 0%;
+  margin:0;
+  background: #212529;
+  width: 160px;
+  border-radius: 5px;
+  display: none;
+  position: absolute;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+  top: 100%;
+  left: 0;
+  z-index: 1050 !important;
+}
+.dropdown-menu li a{
+  display: block;
+  padding: 10px;
+  color: #ddd;
+  text-decoration: none;
+}
+.dropdown-menu li a:hover{
+    background: #495649;
+    color: white;
+}
+.dropdown:hover .dropdown-menu{
+  display: block;
+}
+
+.nav-child {
+  /* text-align: center; */
+  display: flex;
+  flex: 1 1 100px;
+  flex-direction: column;
+  font-size: 13px;
+  align-self: center;
+}
+.nav-child:hover{
+  cursor: pointer;
+ 
+}
+.nav-child img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 5px;
+}
+.dropdown{
+  background: none;
+}
+
+/*  carousel */
+.carousel {
+    width: 100%;
+    max-width: 100%;
+    height: 800px;             /* Responsive height */
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+    position: relative;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;             /* parent height fill करेल */
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    display: block;
+    flex: 1 0 100%;
+}
+.slide.active{
+  display: block;
+}
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.child {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    color: white;
+    z-index: 2;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.indicators {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.indicators span {
+    height: 12px;
+    width: 12px;
+    margin: 0 4px;
+    background: #bbb;
+    display: inline-block;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.indicators span.active {
+    background: white;
+}
+
+
+
+/*  List section */
+.List-main-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 20px;
+  gap: 20px;
+  
+}
+.List-main-container a{
+  text-decoration: none;
+  color: black;
+}
+
+.List-parent-container {
+  flex: 1 1 60%;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.sidebar-container {
+  flex: 1 1 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sidebar-container img {
+  border-radius: 10px;
+  width: 100%;
+  max-width: 300px;
+}
+
+/* list child */
+.list-child-product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+  
+}
+
+.start-element {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.start-element img {
+  width: 80px;
+  height: 80px;
+  border-radius: 5px;
+  object-fit: contain;
+}
+
+.child-column-element h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.child-column-element p {
+  margin: 0;
+  font-size: 14px;
+  color: gray;
+}
+
+/*  Card container */
+.parent-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 10px;
+}
+
+.child-card-container {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1 1 300px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title button{
+    padding: 5px;
+    width: 50px;
+    height: 20px;
+    border-radius: 5px;
+  background: linear-gradient(cyan, salmon);
+
+}
+#background-slide-1{
+    background-image:url("./Data/Fashion\ background\ image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50% 20%;
+}
+.card-parent-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 10px;
+}
+#Furni-background{
+    background-image: url("./Data/Background\ image\ for\ funiture.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50% 20%;
+}
+.card-child-product {
+  margin: 10px;
+  flex: 1 1 150px;
+  width: 200px;
+  height: 200px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card-child-product:hover {
+  transform: scale(1.03);
+}
+
+.card-child-product img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+}
+
+.card-child-product h4 {
+  margin: 5px 0 3px;
+  font-size: 15px;
+}
+
+.card-child-product p {
+  margin: 0;
+  color: green;
+  font-size: 14px;
+}
+.chair-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.chair-container img{
+    width: 150px;
+    height: 200px;
+    margin: 5px;
+    padding: 3px;
+    box-shadow: #172337;
+    border-radius: 10px;
+}
+#Furni-background button{
+    border: none;
+    color: brown;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 10px;
+    cursor: pointer;
+    background-color:radial-gradient(cyan,salmon) ;
+}
+
+/*  Footer */
+footer {
+  background: rgb(10, 1, 1);
+  color: white;
+  padding: 20px;
+  gap: 20px;
+  font-size: 15px;
+}
+
+footer div {
+  flex: 1 1 200px;
+}
+
+footer a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+.footer-links{
+    display: flex;
+    flex-direction: row;
+}
+.footer-about-us{
+    display: flex;
+    flex-direction: row;
+}
+.footer-about-us div{
+    margin: 10px;
+    padding: 10;
+}
+.footer-about-us div img{
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+}
+.copyright{
+    justify-self: center;
+}
+.footer-logos{
+   display: flex;
+   flex-direction: row; 
+}
+.footer-logos span{
+    margin: 5px;
+    font-size: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.footer-logos span img{
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    margin: 2px;
+    object-fit: contain;
+}
+.social-logo{
+    display: flex;
+    flex-direction: row;
+}
+.social-logo img{
+    margin: 5px;
+}
+.footer-links, .footer-about-us, .footer-logos {
+    flex-wrap: wrap;
+}

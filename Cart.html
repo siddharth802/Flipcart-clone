@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f6f6f6;
+    padding: 10px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 5px;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    justify-content: center;
+}
+
+.back {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.cart-container {
+    margin-top: 20px;
+}
+
+.cart-item {
+    display: flex;
+    background: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.info h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.info p {
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.price {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.price .new {
+    color: #e60023;
+    font-weight: bold;
+}
+
+.price .old {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.qty-btn {
+    width: 30px;
+    height: 30px;
+    border: none;
+    background: #ddd;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.remove {
+    margin-top: 8px;
+    background: transparent;
+    border: none;
+    color: red;
+    cursor: pointer;
+}
+
+.summary {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.summary h3 {
+    margin-bottom: 10px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.total {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+</style>
+<body>
+
+    <header class="header">
+        
+        <h2>My Cart</h2>
+    </header>
+
+    <div class="cart-container">
+
+        <!-- Cart Item 1 -->
+        <div class="cart-item">
+            <img src="./Products images/Laptop bag.png" alt="Product Image">
+            <div class="info">
+                <h3>Leather laptop Bag</h3>
+                <p>Size: M | Color: Blue</p>
+
+                <div class="price">
+                    <span class="new">₹499</span>
+                    <span class="old">₹799</span>
+                </div>
+
+                <div class="quantity">
+                    <button class="qty-btn">−</button>
+                    <span>1</span>
+                    <button class="qty-btn">+</button>
+                </div>
+
+                <button class="remove">Remove</button>
+            </div>
+        </div>
+
+        <!-- Price Summary -->
+        <div class="summary">
+            <h3>Price Details</h3>
+            <div class="row">
+                <span>Subtotal</span><span>₹499</span>
+            </div>
+            <div class="row">
+                <span>Discount</span><span>-₹300</span>
+            </div>
+            <div class="row">
+                <span>Delivery Charges</span><span>₹40</span>
+            </div>
+            <div class="row total">
+                <span>Total</span><span>₹239</span>
+            </div>
+        </div>
+
+        <!-- Checkout Button -->
+        <button class="checkout-btn">Proceed to Checkout</button>
+
+    </div>
+
+</body>
+</html>
